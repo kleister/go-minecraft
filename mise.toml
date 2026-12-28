@@ -7,5 +7,5 @@ node = "26"
 prek = "0.6.2"
 task = "3.55.0"
 
-"go:github.com/golangci/golangci-lint/v2/cmd/golangci-lint" = "2.15.0"
+"go:github.com/golangci/golangci-lint/v2/cmd/golangci-lint" = "2.16.0"
 "go:github.com/mgechev/revive" = "1.17.1"
